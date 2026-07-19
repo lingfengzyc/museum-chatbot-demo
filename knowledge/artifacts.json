@@ -1,0 +1,141 @@
+{
+  "collectionName": "Mira Teaching Collection",
+  "version": "2.0",
+  "artifacts": [
+    {
+      "id": "artifact-koons-play-doh",
+      "title": "Play-Doh",
+      "creator": "Jeff Koons",
+      "date": "1994-2014",
+      "medium": "Polychromed aluminum",
+      "canonicalImage": "images/artifacts/koons-play-doh-large.png",
+      "recognitionCues": "Monumental pile of brightly colored Play-Doh-like masses; yellow top section, green and blue side sections, orange, white, purple, red, and teal lower forms; cracked soft-looking surface despite the hard metal material.",
+      "summary": "A monumental sculpture from Jeff Koons's Celebration series that recreates a childlike lump of Play-Doh at enormous scale. It looks soft, spontaneous, and playful, but is actually engineered from painted aluminum.",
+      "interpretation": "The work creates tension between childhood play and high-end fabrication. It asks viewers to notice how something apparently casual and messy can become monumental, expensive, and technically precise.",
+      "facts": [
+        "The work was executed over a long period from 1994 to 2014.",
+        "It is made of polychromed aluminum.",
+        "The sculpture belongs to Koons's Celebration series.",
+        "Its surface imitates the cracks and compressed texture of modeling clay."
+      ],
+      "doNotClaim": [
+        "That the sculpture is actually made of Play-Doh.",
+        "That the color arrangement has one fixed symbolic meaning.",
+        "That the artist's intent can be reduced to childhood nostalgia only."
+      ],
+      "hotspots": [
+        {
+          "id": "koons-yellow-top",
+          "label": "Yellow top mass",
+          "xPercent": 53,
+          "yPercent": 17,
+          "explanation": "This yellow section acts like a crown, immediately signaling scale, color, and toy-like softness."
+        },
+        {
+          "id": "koons-cracked-texture",
+          "label": "Cracked surface",
+          "xPercent": 47,
+          "yPercent": 38,
+          "explanation": "The cracks imitate real modeling clay, even though the work is hard aluminum."
+        },
+        {
+          "id": "koons-color-stack",
+          "label": "Stacked colors",
+          "xPercent": 67,
+          "yPercent": 54,
+          "explanation": "The piled colors make the sculpture feel spontaneous, as if pieces had just been pressed together."
+        }
+      ]
+    },
+    {
+      "id": "artifact-dekooning-the-wave",
+      "title": "The Wave",
+      "creator": "Willem de Kooning",
+      "date": "ca. 1942-1944",
+      "medium": "Oil on fiberboard",
+      "canonicalImage": "images/artifacts/dekooning-the-wave-large.png",
+      "recognitionCues": "Turquoise-green ground, red oval near the top, pink rectangle at upper right, large black and yellow organic forms, and a white-and-yellow curved wave form at the right.",
+      "summary": "An early abstract painting by Willem de Kooning that combines biomorphic curves, geometric accents, and improvisational brushwork.",
+      "interpretation": "The image can be read as a wave, a figure, or a set of moving forms. For students, it is useful because it shows abstraction as something between recognizable image and free composition.",
+      "facts": [
+        "The work is dated ca. 1942-1944.",
+        "It is painted in oil on fiberboard.",
+        "The composition combines organic curves with geometric forms.",
+        "The painting is associated with de Kooning's early abstract work."
+      ],
+      "doNotClaim": [
+        "That the forms represent one fixed subject.",
+        "That the red oval or pink rectangle has a documented symbolic meaning.",
+        "That this belongs to de Kooning's later 1980s style."
+      ],
+      "hotspots": [
+        {
+          "id": "wave-red-oval",
+          "label": "Red oval",
+          "xPercent": 46,
+          "yPercent": 13,
+          "explanation": "The red oval punctuates the green field and gives the upper area a strong visual anchor."
+        },
+        {
+          "id": "wave-pink-rectangle",
+          "label": "Pink rectangle",
+          "xPercent": 81,
+          "yPercent": 24,
+          "explanation": "The rectangle contrasts with the looser organic forms, adding geometric tension."
+        },
+        {
+          "id": "wave-white-curve",
+          "label": "White curved wave",
+          "xPercent": 66,
+          "yPercent": 58,
+          "explanation": "This pale curve is where the title's sense of wave-like movement becomes easiest to see."
+        }
+      ]
+    },
+    {
+      "id": "artifact-nick-cave-soundsuit",
+      "title": "Soundsuit",
+      "creator": "Nick Cave",
+      "date": "2009",
+      "medium": "Fabric with appliqued crochet and buttons, knitted yarn, and mannequin",
+      "canonicalImage": "images/artifacts/nick-cave-soundsuit-large.png",
+      "recognitionCues": "Full-body mannequin form covered in colorful crochet, lace, and doily-like circular patterns; black ground fabric; hooded head shape; long robe silhouette; bright pink, red, green, white, blue, and yellow textile details.",
+      "summary": "A wearable sculptural form from Nick Cave's Soundsuit series. The surface combines craft materials, pattern, color, and bodily concealment.",
+      "interpretation": "The work transforms the body into something protected, ceremonial, and visually overwhelming. It can open discussion about identity, performance, armor, race, gender, and how clothing can hide or amplify a person.",
+      "facts": [
+        "Nick Cave's Soundsuits can function as sculpture, costume, and performance objects.",
+        "This example uses textile and crochet-based materials over a mannequin.",
+        "The covered body removes facial identity and shifts attention to pattern, movement, and surface.",
+        "Cave began the Soundsuit series in response to racialized violence and the 1991 beating of Rodney King."
+      ],
+      "doNotClaim": [
+        "That every Soundsuit makes sound in the same way.",
+        "That this specific object was worn in a specific performance unless sourced.",
+        "That the textile patterns have one fixed meaning."
+      ],
+      "hotspots": [
+        {
+          "id": "cave-hooded-head",
+          "label": "Hooded head",
+          "xPercent": 48,
+          "yPercent": 12,
+          "explanation": "The covered head removes facial identity and changes how we read the body."
+        },
+        {
+          "id": "cave-crochet-circles",
+          "label": "Crochet circles",
+          "xPercent": 49,
+          "yPercent": 25,
+          "explanation": "The circular handmade patterns bring domestic craft into contemporary sculpture."
+        },
+        {
+          "id": "cave-pink-lace",
+          "label": "Pink lace motif",
+          "xPercent": 58,
+          "yPercent": 34,
+          "explanation": "The large pink form draws attention to texture, delicacy, and decoration."
+        }
+      ]
+    }
+  ]
+}

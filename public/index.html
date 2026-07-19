@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+  <title>Mira Museum Guide</title>
+  <link rel="stylesheet" href="styles.css?v=23" />
+</head>
+
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">LESSON 2 · SPECIFIC BOT DESIGN</p>
+        <h1>Mira Museum Guide</h1>
+        <p class="subtitle">
+          A teaching demo for bot-specific interface design: object matching on
+          the left, adaptive guide profile and dialogue on the right.
+        </p>
+      </div>
+    </header>
+
+    <section class="main-layout">
+      <!-- LEFT: approved high-resolution museum image -->
+      <section class="artwork-column">
+        <div class="artwork-heading">
+          <div>
+            <p class="column-label">MUSEUM RECORD</p>
+            <h2 id="artifact-title">Waiting for a match</h2>
+            <p id="artifact-meta" class="artifact-meta">
+              Upload a visitor photo and ask Mira what it is.
+            </p>
+          </div>
+        </div>
+
+        <div id="canonical-frame" class="canonical-frame">
+          <div id="empty-record" class="empty-record">
+            <span class="empty-icon">◎</span>
+            <p>The matched high-resolution museum image will appear here.</p>
+          </div>
+
+          <img
+            id="canonical-image"
+            alt="Matched high-resolution museum artwork"
+            hidden
+          />
+
+          <div id="hotspot-layer" class="hotspot-layer"></div>
+        </div>
+
+        <div class="artwork-footer">
+          <p>
+            Hotspots are curated coordinates placed on the approved
+            high-resolution image.
+          </p>
+        </div>
+      </section>
+
+      <!-- RIGHT: avatar, conversation, and input -->
+      <aside class="assistant-column">
+        <div class="assistant-topbar">
+          <div class="avatar-profile">
+            <div class="avatar-frame">
+              <div class="avatar-effect-layer" aria-hidden="true">
+                <span class="effect-symbol heart heart-1">♡</span>
+                <span class="effect-symbol heart heart-2">♡</span>
+                <span class="effect-symbol heart heart-3">♡</span>
+                <span class="effect-symbol dot dot-1">•</span>
+                <span class="effect-symbol dot dot-2">•</span>
+                <span class="effect-symbol dot dot-3">•</span>
+                <span class="effect-symbol question question-1">?</span>
+                <span class="effect-symbol question question-2">?</span>
+                <span class="effect-symbol question question-3">?</span>
+              </div>
+
+              <img
+                id="guide-avatar"
+                src="images/avatar-user-welcome.png"
+                alt="Mira in a welcoming state"
+              />
+            </div>
+
+            <div class="profile-copy">
+              <div class="profile-name-row">
+                <h2>Mira</h2>
+              </div>
+
+              <p id="avatar-state-text" class="avatar-state-text">
+                Welcoming museum guide
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <section class="answer-panel" aria-live="polite">
+          <div id="answer-bubble" class="answer-bubble">
+            Upload a visitor photo and ask, "What is this?"
+          </div>
+        </section>
+
+        <section class="conversation-panel">
+          <div class="conversation-heading">
+            <h3>Conversation</h3>
+          </div>
+
+          <div
+            id="chat-log"
+            class="chat-log"
+            aria-live="polite"
+          ></div>
+
+          <button
+            id="follow-up-button"
+            class="follow-up-button"
+            type="button"
+            disabled
+          >
+            A follow-up question will appear here.
+          </button>
+
+          <section
+            id="quiz-panel"
+            class="quiz-panel"
+            hidden
+          >
+            <div
+              id="quiz-intro"
+              class="quiz-intro"
+            >
+              <p>All three artworks are ready.</p>
+
+              <button
+                id="quiz-start-button"
+                class="quiz-start-button"
+                type="button"
+              >
+                Try the final mini quiz
+              </button>
+            </div>
+
+            <form
+              id="quiz-form"
+              class="quiz-form"
+              hidden
+            ></form>
+
+            <p
+              id="quiz-feedback"
+              class="quiz-feedback"
+              aria-live="polite"
+            ></p>
+          </section>
+
+          <p
+            id="status-text"
+            class="status-text"
+            role="status"
+          ></p>
+        </section>
+
+        <section class="composer-panel">
+          <form id="chat-form" class="chat-form">
+            <textarea
+              id="message-input"
+              rows="3"
+              maxlength="2000"
+              placeholder="Ask Mira about the artwork..."
+              required
+            ></textarea>
+
+            <div class="composer-actions">
+              <div class="upload-actions">
+                <label
+                  class="upload-button"
+                  for="artwork-input"
+                >
+                  Upload image
+                </label>
+
+                <input
+                  id="artwork-input"
+                  type="file"
+                  accept="image/png,image/jpeg,image/webp"
+                  hidden
+                />
+
+                <span
+                  id="upload-status"
+                  class="upload-status"
+                  aria-live="polite"
+                ></span>
+
+                <button
+                  id="sample-button"
+                  class="sample-button"
+                  type="button"
+                >
+                  Try sample
+                </button>
+              </div>
+
+              <button
+                id="send-button"
+                class="send-button"
+                type="submit"
+              >
+                Ask Mira
+              </button>
+            </div>
+          </form>
+
+          <div
+            id="upload-preview"
+            class="upload-preview"
+          >
+            <img
+              id="visitor-image"
+              src="images/visitor-samples/sample-koons-play-doh.png"
+              alt="Visitor photo preview"
+            />
+
+            <div class="upload-preview-copy">
+              <strong>Visitor photo</strong>
+              <span id="upload-file-name">Sample photo selected</span>
+            </div>
+          </div>
+
+          <div class="prompt-row" aria-label="Suggested questions">
+            <button class="prompt-chip" type="button">
+              What is this?
+            </button>
+
+            <button class="prompt-chip" type="button">
+              What should I notice?
+            </button>
+
+            <button class="prompt-chip" type="button">
+              If this artwork could talk, what would it say?
+            </button>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <div
+    id="confetti-layer"
+    class="confetti-layer"
+    aria-hidden="true"
+  ></div>
+
+  <script src="app.js?v=23" type="module"></script>
+</body>
+</html>
